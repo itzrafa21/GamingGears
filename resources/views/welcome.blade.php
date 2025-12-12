@@ -7,7 +7,11 @@
     <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
 </head>
 <body class="bg-gray-900 text-white min-h-screen flex flex-col">
+<<<<<<< HEAD
 
+=======
+    <!-- Simple Header -->
+>>>>>>> c0eadfd063991834d2f455ed4decec38c93b4b19
     <header class="bg-gray-800 p-4">
         <div class="max-w-4xl mx-auto flex justify-between items-center">
             <h1 class="text-2xl font-bold text-blue-400">GamingGears</h1>
@@ -18,7 +22,11 @@
         </div>
     </header>
 
+<<<<<<< HEAD
 
+=======
+    <!-- Main Content -->
+>>>>>>> c0eadfd063991834d2f455ed4decec38c93b4b19
     <main class="flex-1 flex items-center justify-center">
         <div class="text-center max-w-2xl mx-auto px-4">
             <h2 class="text-5xl font-bold mb-6 text-blue-400">Welcome to GamingGears</h2>
@@ -28,7 +36,11 @@
         </div>
     </main>
 
+<<<<<<< HEAD
 
+=======
+    <!-- Simple Footer -->
+>>>>>>> c0eadfd063991834d2f455ed4decec38c93b4b19
     <footer class="bg-gray-800 p-4 text-center text-gray-400">
         <p>&copy; 2024 GamingGears. All rights reserved.</p>
     </footer>
